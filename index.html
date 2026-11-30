@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — MIRA Browser (Standalone V1)</title>
+    <meta
+      name="description"
+      content="Privacy Policy for the MIRA Browser (Standalone V1) Chrome and Microsoft Edge extension."
+    />
+    <link rel="icon" type="image/png" href="./icon.png" />
+    <style>
+      :root {
+        --bg-main: #000000;
+        --bg-secondary: #0a0a0a;
+        --bg-elevated: #111111;
+        --border-subtle: #252525;
+        --accent: #023e8a;
+        --accent-hover: #0353a4;
+        --text-primary: #ffffff;
+        --text-secondary: #a1a1aa;
+        --text-muted: #8a8a93;
+        --status-ready: #22c55e;
+        --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg-main: #ffffff;
+          --bg-secondary: #f8fafc;
+          --bg-elevated: #f1f5f9;
+          --border-subtle: #e2e8f0;
+          --text-primary: #0f172a;
+          --text-secondary: #475569;
+          --text-muted: #64748b;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: var(--bg-main);
+        color: var(--text-primary);
+        font-family: var(--font-sans);
+        font-size: 15px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .site-header {
+        border-bottom: 1px solid var(--border-subtle);
+        background-color: var(--bg-main);
+      }
+
+      .site-header-inner {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 14px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .brand img {
+        width: 28px;
+        height: 28px;
+        object-fit: contain;
+        border-radius: 6px;
+        display: block;
+      }
+
+      .brand-title {
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: 0.015em;
+        color: var(--text-primary);
+      }
+
+      .version-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 12px;
+        color: var(--text-secondary);
+        white-space: nowrap;
+      }
+
+      .status-dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 9999px;
+        background-color: var(--status-ready);
+      }
+
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 32px 20px 56px;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: -0.015em;
+        line-height: 1.25;
+      }
+
+      .meta-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px 28px;
+        padding: 14px 16px;
+        margin-bottom: 28px;
+        background-color: var(--bg-secondary);
+        border: 1px solid var(--border-subtle);
+        border-radius: 8px;
+        font-size: 13px;
+        color: var(--text-secondary);
+      }
+
+      .meta-item strong {
+        color: var(--text-primary);
+        font-weight: 600;
+      }
+
+      section {
+        padding: 20px 0;
+        border-bottom: 1px solid var(--border-subtle);
+      }
+
+      section:last-of-type {
+        border-bottom: none;
+      }
+
+      h2 {
+        margin: 0 0 10px;
+        font-size: 17px;
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      p {
+        margin: 0 0 10px;
+        color: var(--text-secondary);
+      }
+
+      p:last-child {
+        margin-bottom: 0;
+      }
+
+      ul {
+        margin: 8px 0 0;
+        padding-left: 20px;
+        color: var(--text-secondary);
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      li:last-child {
+        margin-bottom: 0;
+      }
+
+      code {
+        font-family: var(--font-mono);
+        font-size: 13px;
+        padding: 2px 6px;
+        border-radius: 4px;
+        background-color: var(--bg-elevated);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-primary);
+      }
+
+      a {
+        color: #60a5fa;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      @media (prefers-color-scheme: light) {
+        a {
+          color: var(--accent);
+        }
+      }
+
+      .site-footer {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 20px;
+        border-top: 1px solid var(--border-subtle);
+        font-size: 12px;
+        color: var(--text-muted);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      @media (max-width: 540px) {
+        h1 {
+          font-size: 22px;
+        }
+        main {
+          padding: 24px 16px 40px;
+        }
+        .site-header-inner {
+          padding: 12px 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header-inner">
+        <div class="brand">
+          <img src="./icon.png" alt="MIRA Browser official logo" width="28" height="28" />
+          <span class="brand-title">MIRA Browser</span>
+        </div>
+        <span class="version-tag">
+          <span class="status-dot" aria-hidden="true"></span>
+          Standalone V1
+        </span>
+      </div>
+    </header>
+
+    <main>
+      <h1>Privacy Policy</h1>
+
+      <div class="meta-grid">
+        <div class="meta-item"><strong>Effective Date:</strong> November 30, 2026</div>
+        <div class="meta-item"><strong>Extension Name:</strong> MIRA Browser</div>
+        <div class="meta-item"><strong>Version:</strong> 1.0.0 (Standalone V1)</div>
+      </div>
+
+      <section aria-labelledby="sec-overview">
+        <h2 id="sec-overview">1. Overview</h2>
+        <p>
+          MIRA Browser is a standalone browser extension designed with a strict privacy-first
+          architecture. It operates entirely locally inside your browser and does not communicate
+          with external servers or cloud backends.
+        </p>
+      </section>
+
+      <section aria-labelledby="sec-not-collected">
+        <h2 id="sec-not-collected">2. Data We Do NOT Collect</h2>
+        <p>MIRA Browser <strong>never</strong> collects, reads, stores, or transmits:</p>
+        <ul>
+          <li>Browsing history</li>
+          <li>Cookies, session identifiers, passwords, or authentication tokens</li>
+          <li>Keystrokes, form inputs, or personal account credentials</li>
+          <li>Analytics, telemetry, or crash reports</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sec-local-storage">
+        <h2 id="sec-local-storage">3. Local Storage</h2>
+        <p>
+          MIRA Browser uses <code>chrome.storage.local</code> solely on your device to store:
+        </p>
+        <ul>
+          <li>Your per-site allowlist enable/disable preferences</li>
+          <li>
+            Your privacy control toggles (such as read confirmation, playback confirmation, redirect
+            blocking, and screenshot toggle)
+          </li>
+        </ul>
+        <p style="margin-top: 10px">
+          You can clear all locally stored preferences at any time from the
+          <strong>Privacy</strong> tab using <strong>Reset Local Settings</strong>.
+        </p>
+      </section>
+
+      <section aria-labelledby="sec-permissions">
+        <h2 id="sec-permissions">4. Website Access &amp; Permissions</h2>
+        <ul>
+          <li>
+            MIRA Browser restricts all features to a strict, hardcoded allowlist of 11 approved web
+            services (16 exact HTTPS hostnames).
+          </li>
+          <li>
+            Host permissions are requested <strong>optionally</strong> and <strong>only</strong>
+            when you explicitly click <strong>Grant Access</strong> for a specific approved website.
+          </li>
+          <li>
+            Page reading and in-page search run only when initiated by you in the popup and only on
+            approved, enabled tabs.
+          </li>
+          <li>
+            Screenshots use the browser's built-in <code>captureVisibleTab</code> API and remain
+            strictly in your local popup session unless you choose to save the PNG file.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sec-sharing">
+        <h2 id="sec-sharing">5. Third-Party Sharing</h2>
+        <p>
+          MIRA Browser does not sell, rent, or transmit any user data to third parties.
+        </p>
+      </section>
+
+      <section aria-labelledby="sec-contact">
+        <h2 id="sec-contact">6. Contact</h2>
+        <p>
+          For privacy questions or support, please refer to the project repository documentation at
+          <a href="https://github.com/sathiyaraj16/mira" rel="noopener noreferrer">
+            github.com/sathiyaraj16/mira
+          </a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>MIRA Browser — Standalone V1</span>
+      <span>Local-only browser extension • Zero external telemetry</span>
+    </footer>
+  </body>
+</html>
